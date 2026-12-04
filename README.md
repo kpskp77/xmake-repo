@@ -12,6 +12,7 @@ versions across Linux, macOS and Windows.
 
 | Package | License | Description |
 | ------- | ------- | ----------- |
+| [`shuttle`](https://github.com/kpskp77/shuttle) | MIT | A typed publish-subscribe framework for EDA verification environments, where C++ and SystemVerilog components share one broker, one type system and one delivery semantics. The `backend` config selects the kernel integration: `svdpi` (default) or `systemc`. Depends on `weave`, `simlog`, plus `systemc` or `svdpi`. **Experimental:** no version or tag is pinned, every install builds the upstream default branch. |
 | [`simlog`](https://github.com/kpskp77/simlog) | MIT | Simulation logger built on spdlog, wired to the simulator clock. The `backend` config selects the timestamp source: `svdpi` (default) or `systemc`. Depends on `spdlog`, `systemc` and `svdpi`. |
 | [`svdpi`](https://github.com/kpskp77/svdpi) | MIT | SystemVerilog DPI-C header package, for writing C/C++ side DPI import/export functions used by simulators and Verilator. |
 | [`systemc`](https://systemc.org/) | Apache-2.0 | The Accellera SystemC class library for system-level design, modeling and verification. Builds static or shared, automatically sets `SC_CPLUSPLUS` (C++17 for 3.x, C++11 for 2.3.x). |
