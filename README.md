@@ -23,13 +23,13 @@ versions across Linux, macOS and Windows.
 Register this repository once (globally, or per-project with `add_repositories`):
 
 ```console
-$ xrepo add-repo eda git@github.com:kpskp77/xmake-repo.git
+xrepo add-repo eda https://github.com/kpskp77/xmake-repo.git
 ```
 
 or inside your `xmake.lua`:
 
 ```lua
-add_repositories("eda git@github.com:kpskp77/xmake-repo.git")
+add_repositories("eda https://github.com/kpskp77/xmake-repo.git")
 ```
 
 Check [xrepo official guide](https://xrepo.xmake.io) for more details.
@@ -37,7 +37,7 @@ Check [xrepo official guide](https://xrepo.xmake.io) for more details.
 ## Requirements
 
 - xmake >= 2.8
-- A C++ compiler: GCC/Clang/MSVC (C++17 recommended for SystemC 3.x)
+- A C++ compiler: GCC/Clang/MSVC
 - CMake (used by the package build scripts)
 
 ## License

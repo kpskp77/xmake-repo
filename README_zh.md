@@ -21,13 +21,13 @@
 先把仓库注册进去，全局装一次即可：
 
 ```console
-$ xrepo add-repo eda git@github.com:kpskp77/xmake-repo.git
+xrepo add-repo eda https://github.com/kpskp77/xmake-repo.git
 ```
 
 不想全局加的话，写进工程的 `xmake.lua` 里也一样：
 
 ```lua
-add_repositories("eda git@github.com:kpskp77/xmake-repo.git")
+add_repositories("eda https://github.com/kpskp77/xmake-repo.git")
 ```
 
 更多信息参见 [xrepo 官方指南](https://xrepo.xmake.io)
@@ -35,7 +35,7 @@ add_repositories("eda git@github.com:kpskp77/xmake-repo.git")
 ## 环境要求
 
 - xmake >= 2.8
-- C++ 编译器：GCC / Clang / MSVC（建议 C++17，SystemC 3.x 需要）
+- C++ 编译器：GCC / Clang / MSVC
 - CMake：包在安装阶段要用它来编
 
 ## 协议
